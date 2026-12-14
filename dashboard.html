@@ -296,7 +296,7 @@
           <div class="stat"><b>${fmt(e.horasDia, 1)} h</b><span>Encendido ${fmtFecha(e.fecha)}</span><small>${fmt(e.horasMovimientoDia, 1)} mov · ${fmt(e.horasRalentiDia, 1)} ralentí</small></div>
           <div class="stat"><b>${fmt(e.horas7d, 1)} h</b><span>Encendido 7 días</span></div>
         </div>
-        <a class="ficha" href="${esc(e.airtableUrl)}" target="_blank" rel="noopener">Ver ficha del equipo ↗</a>`;
+        <a class="ficha" href="${esc('https://airtable.com/appAAXTzqCsQh7aYr/pagYIyvmxlYK3E9i5?YxKh5%3Aequipo=' + e.id)}" target="_blank" rel="noopener">Ver ficha del equipo ↗</a>`;
     }
 
     function renderSelected() {
